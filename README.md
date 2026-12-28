@@ -10,4 +10,6 @@
 
 <img src="assets/warder.png" width="560" alt="Open faults and latest repairs">
 
+**[Amyrlin](https://github.com/st0rm-bless3d/amyrlin)**: works through your GitHub issues while you sleep
+
 **[Arborist](https://github.com/st0rm-bless3d/arborist)**: cleans up old git worktrees
